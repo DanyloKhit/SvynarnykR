@@ -1,0 +1,8 @@
+{
+  "name": "A Remix Pigpen Cat Hunt 3D",
+  "description": "Explore a mobile 3D pigpen in Ukrainian, hunt for a hidden cat, and discover rare firearms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
